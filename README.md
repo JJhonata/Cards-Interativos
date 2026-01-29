@@ -33,10 +33,6 @@ Página de **cards de perfil** interativos com tema claro/escuro, troca de avata
 ## Como rodar
 
 1. **Clone o repositório**
-   ```bash
-   git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-   cd SEU-REPOSITORIO
-   ```
 
 2. **Imagens**  
    Coloque na pasta `imgs/` as 4 fotos:
@@ -74,5 +70,6 @@ Não é necessário instalar dependências nem rodar servidor.
 ---
 
 ## Licença
+
 
 Este projeto é de uso livre. Sinta-se à vontade para usar e modificar.
