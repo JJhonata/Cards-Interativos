@@ -63,13 +63,10 @@ Não é necessário instalar dependências nem rodar servidor.
 
 ---
 
-## Preview
-
-*(Você pode adicionar um print ou GIF da página aqui depois.)*
-
 ---
 
 ## Licença
 
 
 Este projeto é de uso livre. Sinta-se à vontade para usar e modificar.
+
