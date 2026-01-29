@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards de Perfil</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+
+  <header>
+    <h1>Perfis</h1>
+    <button type="button" id="btn-tema">Modo Escuro</button>
+  </header>
+
+  <main class="cards">
+    <!-- Card 1 -->
+    <article class="card">
+      <div class="card-barra"></div>
+      <button type="button" class="btn-avatar"><img src="imgs/eu1.jpg" alt="Jhonata" class="avatar"></button>
+      <h2>Jhonata Vieira</h2>
+      <p class="cargo">Desenvolvedora Front-end</p>
+      <p class="bio">Gosto de criar interfaces bonitas e acessíveis.</p>
+      <ul class="habilidades">
+        <li>HTML</li><li>CSS</li><li>JS</li>
+      </ul>
+      <div class="contadores">
+        <span><strong class="num-seguidores">100</strong> seguidores</span>
+        <span><strong>50</strong> seguindo</span>
+      </div>
+      <div class="botoes">
+        <button type="button" class="btn btn-cor">Mudar cor</button>
+        <button type="button" class="btn btn-seguir">Seguir</button>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="card">
+      <div class="card-barra"></div>
+      <button type="button" class="btn-avatar"><img src="imgs/larissa1.jpg" alt="Larissa" class="avatar"></button>
+      <h2>Larissa Vieira</h2>
+      <p class="cargo">Designer</p>
+      <p class="bio">Trabalho com design de interfaces e protótipos.</p>
+      <ul class="habilidades">
+        <li>Figma</li><li>UI</li><li>UX</li>
+      </ul>
+      <div class="contadores">
+        <span><strong class="num-seguidores">200</strong> seguidores</span>
+        <span><strong>80</strong> seguindo</span>
+      </div>
+      <div class="botoes">
+        <button type="button" class="btn btn-cor">Mudar cor</button>
+        <button type="button" class="btn btn-seguir">Seguir</button>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
